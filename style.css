@@ -1,0 +1,136 @@
+.main {
+   display: flex
+;
+    flex-direction: row;
+    justify-content: center;
+    height: 271px;
+    width: 850px;
+    border-radius: 4%;
+}
+.text{
+    width: 300px;
+    height: 30px;
+    border:4px solid green;
+   
+    
+}
+.text:focus{
+   border-left-color: #000000;
+      border-right-color:aqua;
+      border-top-color:darkmagenta;
+       border-bottom-color:gold;
+border-style:groove;
+      font-size: 24px;
+     border-radius: 15px;
+    
+}
+.Buget1{
+    
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    padding-right: 69px;
+    line-height: 2px;
+}
+.button1{
+    color: white;
+    background-color: blue;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    height: 50px;
+    border-radius:10%;
+    
+    width: 100px;
+}
+.button2{
+
+    color: white;
+    background-color: blue;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    height: 50px;
+    border-radius:10%;
+    
+    width: 130px;
+}
+
+.center{
+      background-color: aqua;
+    margin-left: 3px;
+    border-radius: 5%;
+    
+}
+
+.center1 {
+       background-color: aqua;
+    margin-left: 30px;
+    border-radius: 5%;
+}
+/* .label2{
+      color: white;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    margin-right: 23px;
+
+} */
+  .section1{
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    align-items: center;
+    width:700px;
+    height:fit-content;
+   background-color:blue;
+   margin-left: 100px;
+ }
+ h3{
+    margin: 60px;
+    color: white;
+
+ }
+ h4{
+    margin-left: 90px;
+    color: white;
+ }
+ /* .main1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width:300px;
+    height: 300px;
+    background: red;
+ } */
+ 
+
+  .Elist{
+    background-color: green;
+    display: flex;
+    flex-direction: column;
+    
+    align-items: center;
+    width: 700px;
+    height: fit-content;
+    margin-left: 100px;
+   
+    
+   
+  }
+  .recorded{
+    
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    
+
+  }
+  .line{
+    background-color: blue;
+    width: 10px;
+    height: 50px;
+  }
+  h2{
+    margin-left: 30px;
+    width: 100px;
+  }
