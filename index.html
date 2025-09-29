@@ -6,11 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="./style.css">
+   <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
     <script differ src="./app.js"></script>
 </head>
 
 <body>
-    <div>
+    <div class="conatiner">
         <div class="main">
 
             <div class="center">
@@ -43,21 +44,19 @@
 
         </section>
         <section class="Elist"> 
-            <h1>Expense List</h1>
+            <h1 class="El">Expense List</h1>
          <div class="recorded">
             <div class="line"></div><br>
             <div><h2 id="list1">Net recharge</h2></div>
             <div><h4 id="costOfProduct">90</h4></div>
-            <div><h4>icon</h4></div>
-            <div><h4>icon</h4></div>
+            <div><h4><i class="material-icons">edit</i></h4></div>
+            <div><h4 onclick="set();"><i class="material-icons">delete</i></h4></div>
          </div>
-           <div class="recorded">
-            <div class="line"></div><br>
-            <div><h2>Samosa</h2></div>
-            <div><h4>90</h4></div>
-            <div><h4>icon</h4></div>
-            <div><h4>icon</h4></div>
-         </div>
+          
+         <!-- <div class="norecord">
+            <h1>No Record Found</h1>
+           
+         </div> -->
         </section>
 </body>
 
