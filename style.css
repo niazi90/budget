@@ -127,40 +127,80 @@
  
 
   .Elist{
-     margin-top: 10px;
-    display: flex
-;
-    flex-direction: column;
-    background-color: white;
-    align-items: center;
-    width: 739px;
+       margin-top: 10px;
+    display: table-row-group;
+    flex-direction: row;
+    /* background-color: rgb(255 0 234); */
     height: fit-content;
-    margin-left: -310px;
-    margin-right: -315px;
+    margin-left: 0px;
+    width: 741px;
+    height: fit-content;
+    margin-right: 0px;
+    background-color: white;
    
+  }
+
+  
+  #Elist{
+       margin-top: 10px;
+    display: table-row-group;
+    flex-direction: row;
+    /* background-color: rgb(255 0 234); */
+    height: fit-content;
+    margin-left: 0px;
+    width: 741px;
+    height: fit-content;
+    margin-right: 0px;
+    background-color: white;
+   
+  }
+  th{
+       text-align: left;
+    
+ 
   }
   .El{
     margin-left: -434px;
     font-size: 30px;
   }
-  .recorded{
+  /* .recorded{
     
     display: flex;
     flex-direction: row;
     align-items: center;
     width: 568px;
 
-  }
+  } */
   h4{
     color: rgb(23, 13, 13);
     width: 40px;
   }
   .line{
-    background-color: blue;
-    width: 10px;
-    height: 50px;
+        background-color: blue;
+    width: 8px;
+    height: 63px;
   }
   h2{
     margin-left: 30px;
     width: 100px;
+  }
+  table{
+    display: table;
+    flex-direction: row;
+    width: 100px;
+    height: 100px;
+    /* background-color: red; */
+  }
+   tbody{
+    display: table;
+    flex-direction: row;
+    width: 770px;
+    height: 100px;
+    /* background-color: red; */
+  }
+
+  td{
+    width: 144px;
+    height: 53px;
+  
   }
